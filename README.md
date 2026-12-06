@@ -1,12 +1,27 @@
-<h1> Software Developer - FullStack </h1>
+<h1> Software Developer </h1>
 
-Desenvolvedor Full Stack com experiência em aplicações web escaláveis e **desenvolvimento com IA (Claude)**, atuando no backend e frontend com **Node.js**, **NestJS**, **PHP**, **Laravel**, **React** e **Vue.js**; sempre com TypeScript, **SOLID** e **Clean Architecture**.
+Com 2 anos de experiência em aplicações web escaláveis e de alta performance.
 
-- Backend, trabalho com microsserviços, APIs REST, **RabbitMQ**, **Redis**, **AWS S3**, **Cloudflare R2** e **PostgreSQL**. Ambientes containerizados com **Docker** e **Kubernetes** fazem parte do meu dia a dia.
-- Frontend, desenvolvo interfaces modernas com **React** e **Vue.js**, usando **Shadcn/UI** e **Lucide React**, com fidelidade ao design system e integração via **Figma**.
-- Desenvolvimento com IA, trabalho com o **Claude** no dia a dia e tenho conhecimento em **harnesses** e **patterns** que tornam o desenvolvimento com agentes de IA mais previsível: contexto bem definido, tarefas delimitadas, ferramentas controladas e validação por testes automatizados e code review.
-- Fluxo de trabalho, uso o **Orca.dev**, um ambiente de desenvolvimento de agentes, para organizar o desenvolvimento com Claude, com worktrees Git isoladas e agentes em paralelo.
+Hoje trabalho na Construtora Capital, desenvolvendo o ERP da empresa. Uso IA no dia a dia, especialmente o Claude, para acelerar o desenvolvimento e manter a qualidade do código. Para aprofundar meu entendimento de IA, estudo referências como Matt Pocock, Lauren Tan, Addy Osmani e Robert C. Martin (Uncle Bob).
 
-Já atuei no **Garupa App**, **Aride Brasil** e **HelperRecruiter**. Tenho experiência com testes automatizados, code reviews e metodologias ágeis.
+Para arquitetura, aplico SOLID e Clean Architecture, com base nos estudos de Rodrigo Branas e Rodrigo Manguinho. Minha preocupação é construir sistemas modulares, testáveis e fáceis de evoluir.
 
-📍 Manaus, Amazonas &nbsp;|&nbsp; 🌐 Disponível para oportunidades remotas
+## Tecnologias que uso no dia a dia
+
+**Backend:** Node.js, NestJS, PHP, Laravel, TypeScript, microsserviços e monorepo, APIs REST, RabbitMQ, Redis, Docker e Kubernetes
+
+**Dados e armazenamento:** PostgreSQL, AWS S3, Cloudflare R2, Drizzle ORM, TypeORM, Prisma e Eloquent
+
+**Frontend:** React, Vue.js, Tailwind CSS, shadcn/ui e TanStack Query, com fidelidade ao design system e colaboração próxima com times de design via Figma
+
+## Formação e leituras
+
+Sigo em formação contínua. Curso Análise e Desenvolvimento de Sistemas na Estácio e estudo inglês na Fisk.
+
+Entre as leituras que guiam meu trabalho estão *O Programador Pragmático*, de Andrew Hunt e David Thomas, e *Fundamentos da Engenharia de Software*, de Nathaniel Schutta e Dan Vega.
+
+## Compartilhando conhecimento
+
+Já palestrei sobre arquitetura de software com Laravel na UniNorte e tenho prazer em trocar ideias sobre desenvolvimento, arquitetura e IA aplicada ao dia a dia de engenharia.
+
+📍 Manaus, Amazonas
