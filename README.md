@@ -16,9 +16,10 @@ Para arquitetura, aplico SOLID e Clean Architecture, com base nos estudos de Rod
 
 ## Formação e leituras
 
-Sigo em formação contínua. Curso Análise e Desenvolvimento de Sistemas na Estácio e estudo inglês na Fisk.
+Curso Análise e Desenvolvimento de Sistemas na Estácio e estudo inglês na Fisk.
 
-Entre as leituras que guiam meu trabalho estão *O Programador Pragmático*, de Andrew Hunt e David Thomas, e *Fundamentos da Engenharia de Software*, de Nathaniel Schutta e Dan Vega.
+Leituras que guiam meu trabalho:
+*O Programador Pragmático*, de Andrew Hunt e David Thomas, e *Fundamentos da Engenharia de Software*, de Nathaniel Schutta e Dan Vega.
 
 ## Compartilhando conhecimento
 
