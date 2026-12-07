@@ -2,7 +2,7 @@
 
 Com 2 anos de experiência em aplicações web escaláveis e de alta performance.
 
-Hoje trabalho na Construtora Capital, desenvolvendo o ERP da empresa. Uso IA no dia a dia, especialmente o Claude, para acelerar o desenvolvimento e manter a qualidade do código. Para aprofundar meu entendimento de IA, estudo referências como Matt Pocock, Lauren Tan, Addy Osmani e Robert C. Martin (Uncle Bob).
+Hoje trabalho na Construtora Capital, desenvolvendo o ERP da empresa. Uso IA no dia a dia, especialmente o Claude. Para aprofundar meu entendimento de IA, estudo referências como Matt Pocock, Lauren Tan, Addy Osmani e Robert C. Martin (Uncle Bob).
 
 Para arquitetura, aplico SOLID e Clean Architecture, com base nos estudos de Rodrigo Branas e Rodrigo Manguinho. Minha preocupação é construir sistemas modulares, testáveis e fáceis de evoluir.
 
