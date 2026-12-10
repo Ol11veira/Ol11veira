@@ -1,6 +1,6 @@
 <h1> Software Developer </h1>
 
-Com 2 anos de experiência em aplicações web escaláveis e de alta performance.
+Com 2 anos de experiência em desenvolvimento full-stack.
 
 Hoje trabalho na Construtora Capital, desenvolvendo o ERP da empresa. Uso IA no dia a dia, especialmente o Claude. Para aprofundar meu entendimento de IA, estudo referências como Matt Pocock, Lauren Tan, Addy Osmani e Robert C. Martin (Uncle Bob).
 
